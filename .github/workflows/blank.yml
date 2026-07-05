@@ -18,6 +18,24 @@ jobs:
       - name: Test
         run: docker compose run --rm v -N -W test .
 
+  tests_0-5-0:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Test
+        run: docker compose run --rm v050 -N -W test .
+
+  tests_0-4-12:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Test
+        run: docker compose run --rm v0412 -N -W test .
+
   tests_0-4-11:
     runs-on: ubuntu-latest
 
