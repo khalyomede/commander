@@ -6,10 +6,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
-### Added
-
-- Support for V 0.4.12, 0.5.0 and 0.5.1.
-
 ## [0.1.0] - 2025-07-06
 
 ### Added
